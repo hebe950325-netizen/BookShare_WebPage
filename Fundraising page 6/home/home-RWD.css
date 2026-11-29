@@ -1,0 +1,409 @@
+/* 響應式 */
+@media screen and (max-width: 1200px) {
+    .slogan {
+        width: 60%;
+    }
+    
+    .slogan .h1 p {
+        font-size: 3.5rem;
+    }
+
+    .content01 {
+        width: 35%;
+        left: 10%;
+    }
+
+    .content01 h1 {
+        font-size: 2.3rem;
+    }
+
+    .information01 {
+        width: 40%;
+        right: 10%;
+        gap: 6px;
+    }
+
+    .information01 #picture01 {
+        width: 85%;
+    }
+
+    #picture02 {
+        width: 18%;
+        left: 15%;
+    }
+
+    #picture03, #picture04, #content03, #content04 {
+        width: 30%;
+    }
+
+    .image01, .image02, .image03, .image04 {
+        width: 450px;
+        height: 350px;
+    }
+
+    .information01 #content02 {
+        gap: 6px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    nav {
+        padding: 0 1%;
+    }
+    
+    nav .logo {
+        font-size: 0.9rem;
+    }
+    
+    nav .logo img {
+        height: 70%;
+    }
+
+    nav .topPagination {
+        width: 45%;
+    }
+
+    .slogan {
+        width: 46%;
+        height: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        top: 25vh;
+    }
+
+    .slogan .h1 p {
+        font-size: 3rem;
+    }
+
+    .content01 {
+        width: 40%;
+        left: 5%;
+    }
+
+    .content01 h1 {
+        font-size: 2rem;
+    }
+
+    .information01 {
+        width: 45%;
+        right: 5%;
+    }
+
+    #picture02 {
+        width: 20%;
+        left: 10%;
+    }
+
+    #picture03, #picture04, #content03, #content04 {
+        width: 35%;
+        position: absolute;
+    }
+
+    #picture03 {
+        right: 15%;
+        top: 15%;
+    }
+
+    #content03 {
+        left: 15%;
+        top: 15%;
+        height: auto;
+        min-height: 100px;
+    }
+
+    #picture04 {
+        left: 15%;
+        top: 40%;
+    }
+
+    #content04 {
+        right: 15%;
+        top: 40%;
+        height: auto;
+        min-height: 100px;
+    }
+
+    #content05 {
+        top: 65%;
+    }
+
+    .image01, .image02, .image03, .image04 {
+        width: 400px;
+        height: 300px;
+    }
+
+    .buttons {
+        padding: 0 150px;
+    }
+
+    .information01 #content02 {
+        gap: 5px;
+    }
+
+    .information01 #content02 .english-text {
+        font-size: 0.9em;
+    }
+
+    .train-section {
+        display: none;
+    }
+
+    .information02 {
+        height: 140vh; 
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        height: auto;
+        min-height: 60px;
+        padding: 10px 1%;
+    }
+
+    nav .logo {
+        font-size: 0.9rem;
+        height: 40px;
+    }
+
+    nav .logo img {
+        height: 100%;
+    }
+
+    nav .topPagination {
+        width: 60%;
+        gap: 3%;
+    }
+
+    .slogan {
+        width: 85%;
+        top: 15vh;
+    }
+
+    .slogan .h1 p {
+        font-size: 2.5rem;
+    }
+
+    .aboutUs {
+        height: auto;
+        padding: 20vh 0;
+    }
+
+    .content01 {
+        width: 90%;
+        position: relative;
+        left: 5%;
+        top: 0;
+        margin-bottom: 30px;
+    }
+
+    .content01 h1 {
+        font-size: 1.8rem;
+        line-height: 3rem;
+    }
+
+    .information01 {
+        width: 90%;
+        position: relative;
+        right: auto;
+        left: 5%;
+        top: 0;
+        margin-bottom: 30px;
+        gap: 15px;
+    }
+
+    .information01 #picture01 {
+        width: 100%;
+    }
+
+    #picture02 {
+        display: none;
+    }
+
+    #picture03, #picture04, #content03, #content04 {
+        width: 90%;
+        left: 5%;
+        right: 5%;
+        position: relative;
+        margin-bottom: 30px;
+    }
+
+    #picture03 {
+        top: 0;
+        margin-top: 20px;
+    }
+
+    #content03 {
+        top: 0;
+        margin-top: 20px;
+        height: auto;
+        min-height: auto;
+    }
+
+    #picture04 {
+        top: 0;
+        margin-top: 20px;
+    }
+
+    #content04 {
+        top: 0;
+        margin-top: 20px;
+        height: auto;
+        min-height: auto;
+    }
+
+    #content05 {
+        top: 0;
+        margin-top: 20px;
+        position: relative;
+    }
+
+    #content03 p, #content04 p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+    .image01, .image02, .image03, .image04 {
+        width: 100%;
+        max-width: 350px;
+        height: 250px;
+    }
+
+    .buttons {
+        padding: 0 50px;
+    }
+
+    .carriage p {
+        font-size: 1rem;
+    }
+
+    .information01 #content02 {
+        width: 100%;
+        gap: 6px;
+    }
+
+    .information01 #content02 p {
+        font-size: 0.9rem;
+    }
+
+    .information01 #aboutLink {
+        margin-top: 6px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    nav {
+        padding: 8px 1%;
+    }
+
+    nav .logo {
+        font-size: 0.8rem;
+        height: 35px;
+    }
+
+    nav .logo img {
+        height: 100%;
+    }
+
+    nav .topPagination {
+        width: 70%;
+        font-size: 0.9rem;
+    }
+
+    .slogan {
+        width: 95%;
+        top: 10vh;
+    }
+
+    .slogan .h1 p {
+        font-size: 2rem;
+    }
+
+    .content01 h1 {
+        font-size: 1.5rem;
+        line-height: 2.5rem;
+    }
+
+    .content01 h1 br {
+        display: none;
+    }
+
+    .information01 #content02 p {
+        font-size: 0.85rem;
+    }
+
+    .information01 #content02 p br {
+        display: none;
+    }
+
+    #content03 p, #content04 p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    #content05 p {
+        font-size: 1.4rem;
+    }
+
+    .slide h2 {
+        font-size: 1.5rem;
+    }
+
+    .slide p {
+        font-size: 1rem;
+    }
+
+    .guideToJoin h2 {
+        font-size: 1.5rem;
+    }
+
+    .guideToJoin p {
+        font-size: 1rem;
+    }
+
+    .donateButton {
+        width: 120px;
+        height: 60px;
+    }
+
+    .donateButton a {
+        font-size: 18px;
+        line-height: 60px;
+    }
+
+    .information01 #content02 {
+        gap: 5px;
+    }
+
+    .information01 #content02 .english-text {
+        font-size: 0.85em;
+    }
+
+    .information01 #aboutLink {
+        margin-top: 5px;
+        font-size: 0.9rem;
+    }
+
+    #picture03, #picture04, #content03, #content04 {
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .content01 h1 {
+        font-size: 2rem !important;
+    }
+    .slogan{
+        width: 45%;
+    }
+
+    .information01 #content02 p {
+        display: none;
+    }
+
+    .information01 #content02 p:first-child {
+        display: block;
+    }
+}

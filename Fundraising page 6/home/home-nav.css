@@ -1,0 +1,170 @@
+nav {
+    height: 9vh;
+    width: 100%;
+    background-color:var(--darkGreen-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow:0 3px 5px rgba(0, 0, 0, 0.3) ;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    padding: 0 2%;
+}
+
+/* popup */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-btn {
+    background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-size: inherit;
+    cursor: pointer;
+    padding: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.dropdown-btn::after {
+    content: "\25BC";
+    font-size: 0.7em;
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover .dropdown-btn::after {
+    transform: rotate(180deg);
+}
+
+.dropdown-content {
+    position: absolute;
+    background-color:var(--darkGreen-color);
+    min-width: 120px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    top: 100%;
+    margin-top: 12px;
+}
+
+.dropdown:hover .dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-content a {
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    position: relative;
+    z-index: 1;
+}
+
+.dropdown-content a::after {
+    display: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #5f865e;
+    padding-left: 20px;
+}
+
+.dropdown-content a::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background-color: #ffffff;
+    transform: scaleY(0);
+    transition: transform 0.2s ease;
+}
+
+.dropdown-content a:hover::before {
+    transform: scaleY(1);
+}
+
+.dropdown .nor {
+    text-decoration: none;
+    font-weight: 400;
+    position: relative;
+}
+
+.dropdown .nor::after {
+    display: none;
+}
+
+.dropdown:hover .nor::after {
+    display: none;
+}
+
+ nav .topPagination{
+    width: 35%;
+    display: flex;
+    gap: 5%;
+    justify-content: flex-end;
+    padding-right: 2%;
+    white-space: nowrap;
+}
+
+ nav .topPagination .nor{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    position: relative;
+}
+
+/* 導覽列懸浮 */
+ nav .topPagination a::after{
+    content: " ";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 1.5px;
+    background-color: rgb(255, 255, 255);
+    transition: width 0.3s ease;
+    
+}
+ nav .topPagination a:hover::after {
+    width: 100%;
+}
+
+ nav .logo {
+    height: 100%;
+    min-width: fit-content;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav .logo img {
+    height: 80%;
+    width: auto;
+    object-fit: contain;
+}
+
+nav .logo a {
+    height: 100%;
+
+}
